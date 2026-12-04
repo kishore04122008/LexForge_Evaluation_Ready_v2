@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="LexForge prototype for evidence-linked regulatory conflict analysis.">
+  <title>LexForge | Regulatory Conflict Resolver</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="brand-mark" aria-hidden="true">LF</div>
+    <div><strong>LexForge</strong><span>Regulatory Conflict Resolver</span></div>
+    <span class="prototype-tag">COMPETITION PROTOTYPE</span>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <p class="eyebrow">CROSS-JURISDICTIONAL LEGAL ENGINEERING</p>
+      <h1>Find regulatory tensions before they become product risks.</h1>
+      <p class="intro">Describe a product feature, add the regulatory text you want checked, and generate an evidence-linked review with candidate conflicts and engineering actions.</p>
+      <div class="trust-note"><strong>Evidence-first:</strong> LexForge only treats uploaded text as its legal source. It does not invent statutes, section numbers, or legal conclusions.</div>
+    </section>
+
+    <section class="panel" aria-labelledby="feature-heading">
+      <div class="section-heading"><span class="step">01</span><div><h2 id="feature-heading">Describe the product feature</h2><p>Be specific about users, data, locations, and operations.</p></div></div>
+      <label for="feature">Product feature description</label>
+      <textarea id="feature" rows="5" maxlength="5000">Build an international customer account feature for an e-commerce application. Customers in Northland and Southland can register, update profiles, and request deletion of personal data. Support regulatory audits while following data-storage, cross-border access, retention, and erasure requirements.</textarea>
+      <div class="field-meta"><span id="feature-count">0 / 5000</span><button class="text-button" id="sample-feature" type="button">Restore demo feature</button></div>
+    </section>
+
+    <section class="panel" aria-labelledby="corpus-heading">
+      <div class="section-heading"><span class="step">02</span><div><h2 id="corpus-heading">Add regulatory source text</h2><p>Upload .txt or .md files. For this offline prototype, PDF and DOCX are not supported.</p></div></div>
+      <div class="upload-area">
+        <label class="file-picker" for="corpus-files"><span aria-hidden="true">＋</span> Choose source files</label>
+        <input id="corpus-files" type="file" accept=".txt,.md,text/plain,text/markdown" multiple>
+        <button id="load-demo" type="button" class="secondary">Load fictional demo corpus</button>
+      </div>
+      <p class="small muted">Limits: 5 files, 1 MB per file, 2 MB total. Files are processed locally in this browser and are not uploaded to a server.</p>
+      <div id="file-list" class="file-list" aria-live="polite"><p class="empty">No source files loaded yet.</p></div>
+      <div class="field-meta"><span id="corpus-status" role="status">Add source text to begin.</span><button id="clear-files" class="text-button" type="button">Clear sources</button></div>
+    </section>
+
+    <section class="action-row">
+      <button id="analyze" class="primary" type="button">Analyze feature <span aria-hidden="true">→</span></button>
+      <span class="small muted">Analysis is a rule-based prototype, not a legal opinion.</span>
+    </section>
+
+    <section id="results" class="results" aria-labelledby="results-heading" hidden>
+      <div class="results-header"><div><p class="eyebrow">ANALYSIS REPORT</p><h2 id="results-heading">Regulatory review</h2></div><button id="export-report" class="secondary" type="button">Export report (.txt)</button></div>
+      <div id="summary-cards" class="summary-grid"></div>
+      <section class="report-section"><h3>Retrieved statutory evidence</h3><p class="muted small">Each item below is a verbatim excerpt from your uploaded corpus. A matched phrase is not proof that a law applies.</p><div id="evidence-list"></div></section>
+      <section class="report-section"><h3>Candidate conflict matrix</h3><div class="table-wrap"><table><thead><tr><th scope="col">Topic</th><th scope="col">Evidence found</th><th scope="col">Potential tension</th><th scope="col">Suggested engineering control</th></tr></thead><tbody id="conflict-rows"></tbody></table></div></section>
+      <section class="report-section"><h3>Draft architecture and policy actions</h3><ol id="actions-list" class="actions-list"></ol></section>
+      <section class="report-section amendment"><div><h3>Simulate a regulatory amendment</h3><p class="muted small">Add a clearly labelled fictional amendment to the loaded corpus and rerun analysis to compare the result.</p></div><button id="amendment" type="button" class="secondary">Inject demo amendment</button></section>
+      <div id="amendment-status" role="status" class="small muted"></div>
+    </section>
+
+    <section class="panel checklist" aria-labelledby="limits-heading">
+      <h2 id="limits-heading">Scope and safeguards</h2>
+      <ul>
+        <li>Candidate issue detection uses transparent keyword rules, not autonomous legal reasoning.</li>
+        <li>Only source text supplied by the user can appear as statutory evidence.</li>
+        <li>Missing, ambiguous, or conflicting source material must be reviewed by a qualified professional.</li>
+        <li>Mandatory statutory rights and deadlines must never be weakened for business convenience.</li>
+        <li>This output is a compliance-engineering draft, not formal legal counsel.</li>
+      </ul>
+    </section>
+    <footer>LexForge • Offline browser prototype • No external libraries • Version 2.0</footer>
+  </main>
+</body>
+</html>

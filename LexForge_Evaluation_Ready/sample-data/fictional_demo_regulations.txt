@@ -1,0 +1,21 @@
+NORTHLAND PERSONAL DATA ACT (FICTIONAL DEMO LAW)
+Section 12 — Local storage
+A controller shall store personal data of Northland residents on approved infrastructure located in Northland.
+
+Section 13 — Erasure requests
+A controller shall provide a process for a data subject to request erasure of personal data, subject to the exceptions stated in this Act.
+
+Section 14 — Regulatory audit
+A controller shall provide the competent authority with access to relevant records for a lawful regulatory audit, subject to appropriate safeguards.
+
+SOUTHLAND DIGITAL ACCOUNTABILITY ACT (FICTIONAL DEMO LAW)
+Section 21 — Cross-border access
+A controller shall document and assess remote access to personal data from outside Southland before such access is enabled.
+
+Section 22 — Retention
+A controller shall define and document retention periods for personal data and securely dispose of data when the applicable retention period ends.
+
+Section 23 — Breach notification
+A controller shall notify the competent authority of a qualifying personal data breach within the period prescribed by this Act.
+
+NOTICE: Every law and jurisdiction in this sample file is fictional and exists only for software demonstration.
